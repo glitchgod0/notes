@@ -1,0 +1,13 @@
+title_name = "Dance Central"
+title_id = "545607D3"
+hash = "492AD6990F0DADA2" # TU0
+
+[[patch]]
+    name = "No Checksum"
+    desc = "Disables the checksum, allowing custom ark files."
+    author = "glitchgod, lunalawl"
+    is_enabled = true
+
+[[patch.be32]]
+    address = 0x82303838 # PlatformMgr::SetDiskError
+    value = 0x4E800020

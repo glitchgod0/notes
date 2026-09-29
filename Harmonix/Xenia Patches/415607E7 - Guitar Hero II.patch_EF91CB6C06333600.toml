@@ -1,0 +1,25 @@
+title_name = "Guitar Hero II"
+title_id = "415607E7"
+hash = "EF91CB6C06333600" # TU1
+
+[[patch]]
+    name = "Strum Limit"
+    desc = "Allows strumming faster than around 17 notes per second."
+    author = "GMS, glitchgod"
+    is_enabled = true
+
+[[patch.be16]]
+    address = 0x8205807c
+    value = 0x3F80 # BE float, originally 52ms, set to 1.
+
+
+[[patch]]
+    name = "Remove overscan"
+    desc = "Removes black box around the game window."
+    author = "glitchgod"
+    is_enabled = true
+
+[[patch.be32]]
+    address = 0x82020bdc
+    value = 0x3F800000 # BE float, originally 52ms, set to 1.
+

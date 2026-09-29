@@ -1,0 +1,2 @@
+Xenia doesn't have a way to have one patch toml for different game title updates afaik. I've appended the module hash to the end of each file to split them. remove that bit before copying into your Xenia install.
+Each toml has a comment saying what version its for 

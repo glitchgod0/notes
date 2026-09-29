@@ -1,0 +1,40 @@
+title_name = "Project Hammer"
+title_id = "545607D3"
+hash = "6B4546C501A62095" # E3 default.xex
+
+[[patch]]
+    name = "No Checksum"
+    desc = "Disables the checksum, allowing custom ark files."
+    author = "glitchgod, lunalawl"
+    is_enabled = true
+
+[[patch.be32]]
+    address = 0x8236f8c8 # PlatformMgr::SetDiskError
+    value = 0x4E800020
+
+[[patch]]
+    name = "No Kinect"
+    desc = "Allows the game to boot without proper Kinect emulation. Not needed on real hardware."
+    author = "glitchgod"
+    is_enabled = true
+
+[[patch.be32]]
+    address = 0x8258294c # NuiInitialize
+    value = 0x60000000
+
+[[patch.be32]]
+    address = 0x82582980 # NuiSkeletonTrackingEnable
+    value = 0x60000000
+
+[[patch.be32]]
+    address = 0x825829c8 # NuiImageStreamOpen color
+    value = 0x60000000
+
+[[patch.be32]]
+    address = 0x82582a20 # NuiImageStreamOpen depth
+    value = 0x60000000
+
+[[patch.be32]]
+    address = 0x8258294c # NuiInitialize
+    value = 0x60000000
+
