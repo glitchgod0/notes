@@ -11,6 +11,8 @@
 * Import `S2 Config.json` from here into Santroller 2
 
 
+Huge shoutout to Sanjay for a ton of help with this and making Santroller
+
 ## Pinouts
 ### Button board to main board pin out:
 1 = Unknown (doesn't seem to connect through to the opposite connector)
